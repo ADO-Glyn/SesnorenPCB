@@ -1,0 +1,18 @@
+.52745-1097 :1 ;Molex Easy On 52745 Series 0.5mm Pitch 10 Way Straight FPC Connector, ZIF Top Contact
+"527451097"
+*STM J
+*NGS
+*PLB 1="1" 2="2" 3="3" 4="4" 5="5" 6="6" 7="7" 8="8" 9="9" 10="10" 11="11" 12="12"
+*MXP 12
+*DFN 52745-1097
+~!Manufacturer_Name (Molex)
+~!Manufacturer_Part_Number (52745-1097)
+~!Mouser Part Number (538-52745-1097)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Molex/52745-1097?qs=R7%2FZKp6KZ2b27M%252BRDUtmgw%3D%3D)
+~!Arrow Part Number (-)
+~!Arrow Price/Stock (-)
+~!Link Datasheet (https://www.molex.com/pdm_docs/sd/527451097_sd.pdf)
+~!Height (-)
+~!3D_Model (52745-1097)
+"52745-1097"
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 7.1!U 8.1!U 9.1!U 10.1!U 11.1!U 12.1!U 

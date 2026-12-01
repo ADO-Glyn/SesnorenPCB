@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART '52745_1097'
+CLASS = IO
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET";
+{========================================================================================}
+ "Molex", "52745-1097" (!) = "", "527451097", "Other", "538-52745-1097", "https://www.mouser.co.uk/ProductDetail/Molex/52745-1097?qs=R7%2FZKp6KZ2b27M%252BRDUtmgw%3D%3D", "", "", "Molex Easy On 52745 Series 0.5mm Pitch 10 Way Straight FPC Connector, ZIF Top Contact", "https://www.molex.com/pdm_docs/sd/527451097_sd.pdf"
+END_PART
+
+END.
