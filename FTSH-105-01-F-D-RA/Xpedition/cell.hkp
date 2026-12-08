@@ -1,0 +1,134 @@
+.FILETYPE CELL_LIBRARY
+.VERSION "02.50"
+.DATE "Monday, December 07, 2026 10:17 AM"
+
+.UNITS MM
+
+.PACKAGE_CELL "FTSH-105-XX-YYY-D-RA"
+ ..PACKAGE_GROUP CONNECTOR
+ ..MOUNT_TYPE THROUGH
+ ..NUMBER_LAYERS 12
+ ..PIN "1"
+  ...XY (0,0)
+  ...PADSTACK "c110h71"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "2"
+  ...XY (0,1.27)
+  ...PADSTACK "c110h71"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "3"
+  ...XY (1.27,0)
+  ...PADSTACK "c110h71"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "4"
+  ...XY (1.27,1.27)
+  ...PADSTACK "c110h71"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "5"
+  ...XY (2.54,0)
+  ...PADSTACK "c110h71"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "6"
+  ...XY (2.54,1.27)
+  ...PADSTACK "c110h71"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "7"
+  ...XY (3.81,0)
+  ...PADSTACK "c110h71"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "8"
+  ...XY (3.81,1.27)
+  ...PADSTACK "c110h71"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "9"
+  ...XY (5.08,0)
+  ...PADSTACK "c110h71"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "10"
+  ...XY (5.08,1.27)
+  ...PADSTACK "c110h71"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..TEXT "Ref Des"
+  ...TEXT_TYPE REF_DES
+  ...DISPLAY_ATTR
+   ....XY (0,0)
+   ....TEXT_LYR SILKSCREEN_MNT_LYR
+   ....DISPLAY_CONDITION ANY_MOUNT
+   ....HORZ_JUST LEFT
+   ....VERT_JUST BOTTOM
+   ....HEIGHT 1.27
+   ....WIDTH 0.127
+   ....STROKE_WIDTH 0.127
+   ....ROTATION 0
+   ....FONT "VeriBest Gerber 0"
+   ....TEXT_OPTIONS NONE
+ ..TEXT "Part No"
+  ...TEXT_TYPE PARTNO
+  ...DISPLAY_ATTR
+   ....XY (0,0)
+   ....TEXT_LYR ASSEMBLY_MNT_LYR
+   ....DISPLAY_CONDITION ANY_MOUNT
+   ....HORZ_JUST LEFT
+   ....VERT_JUST TOP
+   ....HEIGHT 1.27
+   ....WIDTH 0.127
+   ....STROKE_WIDTH 0.127
+   ....ROTATION 0
+   ....FONT "VeriBest Gerber 0"
+   ....TEXT_OPTIONS NONE
+ ..ASSEMBLY_OUTLINE
+  ...DISPLAY_WIDTH 0.2
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.2
+   ....XY (-0.635, -1.295)
+          (5.715, -1.295)
+          (5.715, -3.805)
+          (-0.635, -3.805)
+          (-0.635, -1.295)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.1
+   ....XY (-0.635, -1.295)
+          (5.715, -1.295)
+          (5.715, -3.805)
+          (-0.635, -3.805)
+          (-0.635, -1.295)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...CIRCLE_PATH
+   ....WIDTH 0.2
+   ....XY (-0.85, 0)
+   ....RADIUS 0.05
+   ....STYLE SOLIDLINE
+ ..PLACEMENT_OUTLINE
+  ...HEIGHT 0
+  ...UNDERSIDE_SPACE 0
+  ...DISPLAY_WIDTH 0
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.05
+   ....XY (-1.95, 2.82)
+          (6.915, 2.82)
+          (6.915, -5.005)
+          (-1.95, -5.005)
+          (-1.95, 2.82)

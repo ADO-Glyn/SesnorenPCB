@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART '62301021021'
+CLASS = IO
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Wurth Elektronik", "62301021021" (!) = "", "62301021021", "Other", "710-62301021021", "https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/62301021021?qs=OlC7AqGiEDl7NeOWDm3j1w%3D%3D", "", "", "WR-PHD 1.27 mm Dual SMT Socket Header H=4.50mm 10 pins, dual row, straight, gold plating", "https://www.we-online.com/catalog/datasheet/62301021021.pdf", "4.9 mm"
+END_PART
+
+END.

@@ -1,0 +1,18 @@
+.62301021021 :1 ;WR-PHD 1.27 mm Dual SMT Socket Header H=4.50mm 10 pins, dual row, straight, gold plating
+"62301021021"
+*STM J
+*NGS
+*PLB 1="1" 2="2" 3="3" 4="4" 5="5" 6="6" 7="7" 8="8" 9="9" 10="10"
+*MXP 10
+*DFN 62301021021
+~!Manufacturer_Name (Wurth Elektronik)
+~!Manufacturer_Part_Number (62301021021)
+~!Mouser Part Number (710-62301021021)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/62301021021?qs=OlC7AqGiEDl7NeOWDm3j1w%3D%3D)
+~!Arrow Part Number (-)
+~!Arrow Price/Stock (-)
+~!Link Datasheet (https://www.we-online.com/catalog/datasheet/62301021021.pdf)
+~!Height (4.9mm)
+~!3D_Model (62301021021)
+"62301021021"
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 7.1!U 8.1!U 9.1!U 10.1!U 

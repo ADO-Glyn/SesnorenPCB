@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART '20021112_00012T4LF'
+CLASS = IO
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Amphenol Communications Solutions", "20021112-00012T4LF" (!) = "", "2002111200012T4LF", "Other", "", "", "", "", "Minitek127<sup></sup>,  Board to Board connector, Unshrouded Right Angled Header, Through Hole, Double Row, 12 Positions, 1.27 mm (.050in) Pitch.", "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_minitek127_btb.pdf", "3.63 mm"
+END_PART
+
+END.

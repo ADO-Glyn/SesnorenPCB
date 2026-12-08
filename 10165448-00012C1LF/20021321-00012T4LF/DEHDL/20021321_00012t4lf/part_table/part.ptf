@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART '20021321_00012T4LF'
+CLASS = IO
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Amphenol Communications Solutions", "20021321-00012T4LF" (!) = "", "2002132100012T4LF", "Other", "", "", "", "", "PCB Receptacle, Board-to-Board, 1.27 mm, 2 Rows, 12 Contacts, Surface Mount Straight ", "https://cdn.amphenol-cs.com/media/wysiwyg/files/drawing/20021321.pdf", "4.65 mm"
+END_PART
+
+END.

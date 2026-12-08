@@ -1,0 +1,9 @@
+Manufacturer=Amphenol Communications Solutions
+PartNumber=20021321-00012T4LF
+PartCategory=Connector
+PackageCategory=Other
+PinCount=12
+Version=2.1
+Released=2025-11-08 13:42:17
+Downloaded=2026-12-07 14:25:14
+3D=Y
